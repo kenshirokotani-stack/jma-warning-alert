@@ -34,11 +34,13 @@
   "https://www.data.jma.go.jp/developer/xml/data/20261129004754_0_VPWW54_290000.xml",
   "https://www.data.jma.go.jp/developer/xml/data/20261129153953_0_VPWW61_290000.xml",
   "https://www.data.jma.go.jp/developer/xml/data/20261129154000_0_VPWW54_290000.xml",
-  "https://www.data.jma.go.jp/developer/xml/data/20261129195822_0_VPWW54_290000.xml"
+  "https://www.data.jma.go.jp/developer/xml/data/20261129195822_0_VPWW54_290000.xml",
+  "https://www.data.jma.go.jp/developer/xml/data/20261130000145_0_VPWW61_290000.xml",
+  "https://www.data.jma.go.jp/developer/xml/data/20261130000148_0_VPWW54_290000.xml"
  ],
  "notified": {},
  "last_long": "2026-11-30T09:00:42.698881+09:00",
- "last_checked": "2026-11-30T09:00:42.698881+09:00",
+ "last_checked": "2026-11-30T09:10:27.014367+09:00",
  "consecutive_failures": 0,
  "src": {
   "H27": {},
