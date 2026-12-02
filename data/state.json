@@ -44,8 +44,8 @@
   "https://www.data.jma.go.jp/developer/xml/data/20261202005007_0_VPWW61_290000.xml"
  ],
  "notified": {},
- "last_long": "2026-12-02T11:00:42.232456+09:00",
- "last_checked": "2026-12-02T11:50:28.461495+09:00",
+ "last_long": "2026-12-02T12:00:47.957563+09:00",
+ "last_checked": "2026-12-02T12:00:47.957563+09:00",
  "consecutive_failures": 0,
  "src": {
   "H27": {},
